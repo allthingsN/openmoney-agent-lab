@@ -3,9 +3,9 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@ai-sdk/anthropic": "4.0.97",
-    "@ai-sdk/mcp": "2.0.91",
-    "ai": "7.0.163",
+    "@ai-sdk/anthropic": "4.0.112",
+    "@ai-sdk/mcp": "2.0.107",
+    "ai": "7.0.186",
     "tsx": "4.23.15",
     "zod": "4.6.7"
   }
